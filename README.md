@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=156262&center=true&vCenter=true&width=600&lines=Hi+!+I'm+Akshata;MS+Cybersecurity+%40+NYU+Tandon;Application+Security+%7C+AI+Security;The+oldest+rule+in+appsec%3A+don't+trust+user+input." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=156262&center=true&vCenter=true&width=600&lines=Hi+!+I'm+Akshata;MS+Cybersecurity+%40+NYU+Tandon;Application+Security+%7C+AI+Security" alt="Typing SVG" />
 </div>
 
 <br/>
